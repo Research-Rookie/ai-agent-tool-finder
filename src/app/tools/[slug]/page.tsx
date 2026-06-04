@@ -21,7 +21,13 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
   return {
     title: `${tool.name} — ${tool.shortDescription.slice(0, 80)}`,
     description: tool.shortDescription,
-    openGraph: { title: tool.name, description: tool.shortDescription },
+    alternates: { canonical: `https://aiagenttoolfinder.com/tools/${tool.slug}` },
+    openGraph: {
+      title: tool.name,
+      description: tool.shortDescription,
+      url: `https://aiagenttoolfinder.com/tools/${tool.slug}`,
+      type: "article",
+    },
   };
 }
 

@@ -18,7 +18,17 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
   const { slug } = await params;
   const uc = useCases.find((u) => u.slug === slug);
   if (!uc) return {};
-  return { title: `AI Agent Tools for ${uc.name}`, description: uc.description };
+  return {
+    title: `AI Agent Tools for ${uc.name}`,
+    description: uc.description,
+    alternates: { canonical: `https://aiagenttoolfinder.com/use-cases/${slug}` },
+    openGraph: {
+      title: `AI Agent Tools for ${uc.name}`,
+      description: uc.description,
+      url: `https://aiagenttoolfinder.com/use-cases/${slug}`,
+      type: "website",
+    },
+  };
 }
 
 export default async function UseCasePage({ params }: Props) {

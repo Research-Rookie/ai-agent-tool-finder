@@ -24,7 +24,13 @@ export async function generateMetadata({ params }: { params: Promise<{ seo: stri
   return {
     title: page.title,
     description: page.description,
-    openGraph: { title: page.title, description: page.description },
+    alternates: { canonical: `https://aiagenttoolfinder.com/${seo}` },
+    openGraph: {
+      title: page.title,
+      description: page.description,
+      url: `https://aiagenttoolfinder.com/${seo}`,
+      type: "website",
+    },
   };
 }
 

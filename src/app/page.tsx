@@ -1,9 +1,27 @@
+import type { Metadata } from "next";
 import Link from "next/link";
 import tools from "@/data/tools.json";
 import catData from "@/data/categories.json";
 const { categories, useCases } = catData;
 import { ToolCard } from "@/components/ToolCard";
 import type { Tool } from "@/types";
+
+export const metadata: Metadata = {
+  title: "AI Agent Tool Finder — Best Tools for Building AI Agents",
+  description: "Browse, compare, and discover the best AI agent tools — frameworks, search APIs, MCP platforms, integrations, workflow automation, vector databases, and more.",
+  alternates: { canonical: "https://aiagenttoolfinder.com" },
+  openGraph: {
+    title: "AI Agent Tool Finder — Best Tools for Building AI Agents",
+    description: "Browse, compare, and discover the best AI agent tools.",
+    url: "https://aiagenttoolfinder.com",
+    type: "website",
+  },
+  twitter: {
+    card: "summary",
+    title: "AI Agent Tool Finder",
+    description: "Browse, compare, and discover the best AI agent tools.",
+  },
+};
 
 const homepageSchema = {
   "@context": "https://schema.org",

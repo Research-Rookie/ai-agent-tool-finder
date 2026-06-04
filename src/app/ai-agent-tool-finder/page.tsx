@@ -4,6 +4,13 @@ import { RecommendationWizard } from "@/components/RecommendationWizard";
 export const metadata: Metadata = {
   title: "AI Agent Tool Finder — Get Your Personalized Tool Stack",
   description: "Answer 4 questions and get a personalized AI agent tool stack recommendation. Find the best frameworks, APIs, and infrastructure for your use case.",
+  alternates: { canonical: "https://aiagenttoolfinder.com/ai-agent-tool-finder" },
+  openGraph: {
+    title: "AI Agent Tool Finder — Get Your Personalized Tool Stack",
+    description: "Answer 4 questions and get a personalized AI agent tool stack recommendation.",
+    url: "https://aiagenttoolfinder.com/ai-agent-tool-finder",
+    type: "website",
+  },
 };
 
 export default function ToolFinderPage() {

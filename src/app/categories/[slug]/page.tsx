@@ -18,7 +18,17 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
   const { slug } = await params;
   const cat = categories.find((c) => c.slug === slug);
   if (!cat) return {};
-  return { title: `${cat.name} — AI Agent Tools`, description: cat.description };
+  return {
+    title: `${cat.name} — AI Agent Tools`,
+    description: cat.description,
+    alternates: { canonical: `https://aiagenttoolfinder.com/categories/${slug}` },
+    openGraph: {
+      title: `${cat.name} — AI Agent Tools`,
+      description: cat.description,
+      url: `https://aiagenttoolfinder.com/categories/${slug}`,
+      type: "website",
+    },
+  };
 }
 
 export default async function CategoryPage({ params }: Props) {

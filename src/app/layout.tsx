@@ -6,6 +6,7 @@ export const metadata: Metadata = {
   title: { default: "AI Agent Tool Finder — Best Tools for Building AI Agents", template: "%s | AI Agent Tool Finder" },
   description: "Browse, compare, and discover the best AI agent tools — frameworks, search APIs, MCP platforms, integrations, workflow automation, vector databases, and more.",
   metadataBase: new URL("https://aiagenttoolfinder.com"),
+  alternates: { canonical: "https://aiagenttoolfinder.com" },
   robots: { index: true, follow: true },
   openGraph: {
     title: "AI Agent Tool Finder",

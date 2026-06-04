@@ -45,7 +45,17 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
   const { slug } = await params;
   const comp = COMPARISONS[slug];
   if (!comp) return {};
-  return { title: `${comp.title}: Comparison Guide`, description: `Compare ${comp.title} — features, pricing, MCP support, authentication, and ideal use cases.` };
+  return {
+    title: `${comp.title}: Comparison Guide`,
+    description: `Compare ${comp.title} — features, pricing, MCP support, authentication, and ideal use cases.`,
+    alternates: { canonical: `https://aiagenttoolfinder.com/comparisons/${slug}` },
+    openGraph: {
+      title: `${comp.title}: Comparison Guide`,
+      description: `Compare ${comp.title} — features, pricing, MCP support, authentication, and ideal use cases.`,
+      url: `https://aiagenttoolfinder.com/comparisons/${slug}`,
+      type: "article",
+    },
+  };
 }
 
 export default async function ComparisonPage({ params }: Props) {

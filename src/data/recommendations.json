@@ -1,0 +1,56 @@
+{
+  "questions": [
+    {
+      "id": "agent_type",
+      "question": "What are you building?",
+      "options": [
+        { "value": "sales", "label": "Sales Agent", "description": "Outreach, CRM, lead enrichment" },
+        { "value": "research", "label": "Research Agent", "description": "Deep research, analysis, synthesis" },
+        { "value": "finance", "label": "Finance Agent", "description": "Market data, filings, analysis" },
+        { "value": "customer-support", "label": "Customer Support Agent", "description": "Tickets, knowledge base, chat" },
+        { "value": "coding", "label": "Coding Agent", "description": "Code gen, review, documentation" },
+        { "value": "general", "label": "General Agent", "description": "Multi-purpose AI assistant" }
+      ]
+    },
+    {
+      "id": "capabilities",
+      "question": "What capabilities do you need? (Select all that apply)",
+      "options": [
+        { "value": "search", "label": "Web Search", "description": "Search the web and extract content" },
+        { "value": "browser", "label": "Browser Automation", "description": "Interact with websites like a human" },
+        { "value": "crm", "label": "CRM Integration", "description": "Connect to Salesforce, HubSpot, etc." },
+        { "value": "email", "label": "Email", "description": "Send/receive emails via Gmail, Outlook" },
+        { "value": "database", "label": "Database & Storage", "description": "Vector search, SQL, data persistence" },
+        { "value": "workflows", "label": "Workflow Automation", "description": "Multi-step automations and API orchestration" },
+        { "value": "mcp", "label": "MCP Protocol", "description": "Model Context Protocol tool connectivity" },
+        { "value": "knowledge", "label": "Knowledge Base / RAG", "description": "Retrieval-augmented generation, document Q&A" }
+      ]
+    },
+    {
+      "id": "open_source",
+      "question": "Do you prefer open-source tools?",
+      "options": [
+        { "value": "yes", "label": "Yes", "description": "Prefer open-source, self-hostable tools" },
+        { "value": "no", "label": "No Preference", "description": "Open to both open-source and managed services" }
+      ]
+    },
+    {
+      "id": "team_size",
+      "question": "What's your team size?",
+      "options": [
+        { "value": "solo", "label": "Solo Developer", "description": "Building alone or as a side project" },
+        { "value": "startup", "label": "Startup (2-10)", "description": "Small team, fast iteration" },
+        { "value": "smb", "label": "SMB (11-100)", "description": "Growing team with established processes" },
+        { "value": "enterprise", "label": "Enterprise (100+)", "description": "Large organization with compliance needs" }
+      ]
+    }
+  ],
+  "rules": {
+    "sales": { "tags": ["crm", "email", "oauth", "workflow"], "frameworks": ["langchain", "crewai"], "infra": ["composio", "n8n"] },
+    "research": { "tags": ["search", "web-scraping", "rag", "semantic-search"], "frameworks": ["langchain", "llamaindex"], "infra": ["tavily", "exa"] },
+    "finance": { "tags": ["financial-data", "search", "api-aggregation", "web-scraping"], "frameworks": ["langchain"], "infra": ["qveris", "tavily"] },
+    "customer-support": { "tags": ["oauth", "email", "workflow", "knowledge"], "frameworks": ["langchain", "openai-agents-sdk"], "infra": ["composio", "zapier"] },
+    "coding": { "tags": ["code-generation", "browser-automation", "search"], "frameworks": ["openai-agents-sdk", "langchain"], "infra": ["v0", "stagehand"] },
+    "general": { "tags": ["search", "workflow", "mcp"], "frameworks": ["langchain", "openai-agents-sdk"], "infra": ["qveris", "composio"] }
+  }
+}

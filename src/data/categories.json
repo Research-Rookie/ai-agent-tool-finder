@@ -1,0 +1,23 @@
+{
+  "categories": [
+    { "slug": "frameworks", "name": "Agent Frameworks", "description": "Build and orchestrate AI agents with these development frameworks and SDKs.", "icon": "Code2" },
+    { "slug": "search", "name": "Search & Web Tools", "description": "Give your AI agents web search, semantic search, and content extraction capabilities.", "icon": "Search" },
+    { "slug": "mcp", "name": "MCP Platforms", "description": "Model Context Protocol servers, registries, and discovery platforms for AI agent tools.", "icon": "Plug2" },
+    { "slug": "integrations", "name": "Integrations", "description": "Connect AI agents to SaaS apps, APIs, and enterprise systems with managed authentication.", "icon": "Link2" },
+    { "slug": "workflows", "name": "Workflow Automation", "description": "Automate multi-step workflows and API orchestrations with visual builders and code-level control.", "icon": "Workflow" },
+    { "slug": "vector-databases", "name": "Vector Databases", "description": "Store and search embeddings for AI agent knowledge bases and long-term memory.", "icon": "Database" },
+    { "slug": "browser-automation", "name": "Browser Automation", "description": "Headless browsers and AI-powered web automation for agent interactions with websites.", "icon": "Globe" },
+    { "slug": "code-execution", "name": "Code Execution", "description": "Sandboxed code execution, UI generation, and developer tooling for AI agents.", "icon": "Terminal" },
+    { "slug": "data", "name": "Data & Storage", "description": "Databases, data platforms, and storage solutions for AI agent applications.", "icon": "HardDrive" },
+    { "slug": "observability", "name": "Observability", "description": "Monitor, trace, and debug AI agent behavior in production.", "icon": "Eye" },
+    { "slug": "auth", "name": "Authentication", "description": "User authentication, OAuth management, and identity for AI agent applications.", "icon": "Shield" },
+    { "slug": "infrastructure", "name": "Infrastructure", "description": "Core infrastructure for AI agents — API gateways, capability routing, and platform services.", "icon": "Server" }
+  ],
+  "useCases": [
+    { "slug": "finance", "name": "Finance", "description": "AI agent tools for financial research, market analysis, trading, and due diligence.", "icon": "TrendingUp", "recommendedTools": ["qveris", "tavily", "exa", "firecrawl", "langchain"] },
+    { "slug": "sales", "name": "Sales", "description": "AI agent tools for sales automation, CRM integration, lead enrichment, and outreach.", "icon": "Users", "recommendedTools": ["composio", "n8n", "zapier", "pipedream", "clerk"] },
+    { "slug": "research", "name": "Research", "description": "AI agent tools for deep research, content analysis, data synthesis, and knowledge discovery.", "icon": "BookOpen", "recommendedTools": ["tavily", "exa", "firecrawl", "llamaindex", "langchain"] },
+    { "slug": "customer-support", "name": "Customer Support", "description": "AI agent tools for customer service automation, ticketing, knowledge base search, and multi-channel support.", "icon": "MessageCircle", "recommendedTools": ["composio", "zapier", "n8n", "langfuse", "mem0"] },
+    { "slug": "coding", "name": "Coding Agents", "description": "AI agent tools for code generation, code review, documentation search, and developer workflows.", "icon": "Code2", "recommendedTools": ["langchain", "openai-agents-sdk", "v0", "stagehand", "firecrawl"] }
+  ]
+}
